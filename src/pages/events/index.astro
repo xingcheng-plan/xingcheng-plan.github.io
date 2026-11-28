@@ -1,11 +1,26 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import ColumnLayout from '../../layouts/ColumnLayout.astro';
+import { eventLinks } from '../../data/navigation.mjs';
 import { getCollection } from 'astro:content';
-
-const events = (await getCollection('events')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const events = (await getCollection('events')).sort((a,b)=>b.data.date.getTime()-a.data.date.getTime());
 ---
-
-<BaseLayout title="活动记录" description="浏览星程计划的活动记录、见面会日程、照片与现场影像。">
-  <section class="page-hero"><div class="container"><span class="section-kicker">MOMENTS & EVENTS</span><h1>活动记录</h1><p>把一起学习、交流和实践的时刻留在这里。</p></div></section>
-  <section class="section-pad"><div class="container"><div class="section-heading"><div><span class="section-kicker">按时间浏览</span><h2>近期活动</h2></div><span class="event-count">{String(events.length).padStart(2, '0')} 项记录</span></div><div class="event-list">{events.map((event) => <a class="event-card" href={`/events/${event.id}/`}><img src={event.data.hero} alt={event.data.heroAlt} loading="lazy" /><div class="event-card-copy"><time datetime={event.data.date.toISOString().slice(0, 10)}>{event.data.date.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' })}</time><h3>{event.data.title}</h3><p>{event.data.summary}</p><span>查看活动详情与影像 <span aria-hidden="true">→</span></span></div></a>)}</div></div></section>
-</BaseLayout>
+<ColumnLayout title="全部活动" sectionTitle="活动记录" sectionHref="/events/" links={eventLinks} variant="listing" description="浏览星程计划的活动记录、见面会日程、照片与现场影像。">
+  <p class="event-search-query" hidden data-event-query-wrap>搜索关键词：<strong data-event-query></strong></p>
+  <ul class="eagle-listing-rows" aria-label="活动列表">
+    {events.map(event=><li class="eagle-listing-row" data-event-search={`${event.data.title} ${event.data.summary}`}><h2><a href={`/events/${event.id}/`} title={event.data.title}>{event.data.title}</a></h2><div class="eagle-listing-date"><time datetime={event.data.date.toISOString().slice(0,10)}>{event.data.date.toISOString().slice(0,10)}</time></div></li>)}
+  </ul>
+  <p class="event-empty" hidden role="status" data-event-empty>没有找到匹配的活动，请尝试其他关键词。</p>
+  <p class="eagle-listing-count" data-event-count>共 {events.length} 条记录</p>
+  <script>
+    const query=(new URLSearchParams(location.search).get('search')??'').slice(0,100).trim();
+    if(query){
+      const normalized=query.normalize('NFKC').toLocaleLowerCase('zh-CN');
+      let count=0;
+      document.querySelectorAll<HTMLElement>('[data-event-search]').forEach(row=>{const matches=(row.dataset.eventSearch??'').normalize('NFKC').toLocaleLowerCase('zh-CN').includes(normalized);row.hidden=!matches;if(matches)count++;});
+      const label=document.querySelector<HTMLElement>('[data-event-query]');if(label)label.textContent=query;
+      const wrap=document.querySelector<HTMLElement>('[data-event-query-wrap]');if(wrap)wrap.hidden=false;
+      const total=document.querySelector<HTMLElement>('[data-event-count]');if(total)total.textContent=`共 ${count} 条记录`;
+      const empty=document.querySelector<HTMLElement>('[data-event-empty]');if(empty)empty.hidden=count>0;
+    }
+  </script>
+</ColumnLayout>

@@ -1,0 +1,42 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import '../styles/eagle-listing.css';
+import '../styles/eagle-column.css';
+interface Link { href: string; label: string; }
+interface Props {
+  title: string;
+  sectionTitle: string;
+  description: string;
+  links: Link[];
+  sectionHref: string;
+  banner?: string;
+  bannerAlt?: string;
+  variant?: 'content' | 'listing';
+}
+const { title, sectionTitle, description, links, sectionHref, banner = '/eagle/campus-banner.jpg', bannerAlt = '浙江大学计算机科学与技术学院校园景观', variant = 'content' } = Astro.props;
+const currentPath = Astro.url.pathname;
+---
+<BaseLayout title={sectionTitle === title ? title : `${title} · ${sectionTitle}`} description={description} image={banner}>
+  <img class="eagle-listing-banner" src={banner} alt={bannerAlt} />
+  <nav class="eagle-listing-mobile-nav" aria-label={`${sectionTitle}栏目`}>{links.map(link => <a href={link.href} aria-current={currentPath === link.href ? 'page' : undefined}>{link.label}</a>)}</nav>
+  <div class="eagle-listing eagle-column" data-column-section={sectionHref}>
+    <div class="eagle-listing-inner">
+      <nav class="eagle-listing-sidebar" aria-label={`${sectionTitle}栏目`}>
+        <div class="eagle-listing-sidebar-title"><h2>{sectionTitle}</h2></div>
+        <div class="eagle-listing-sidebar-links">{links.map(link => <a href={link.href} aria-current={currentPath === link.href ? 'page' : undefined}>{link.label}</a>)}</div>
+      </nav>
+      <section class="eagle-listing-content" aria-labelledby="column-title">
+        <div class="eagle-listing-heading">
+          <div class="eagle-listing-heading-inner"><h1 id="column-title">{title}</h1></div>
+          <nav class="eagle-listing-breadcrumb" aria-label="面包屑"><span>当前位置：</span><a href="/">首页</a><img src="/eagle/chevron-right.svg" alt="" width="9" height="14" />{title !== sectionTitle && <><a href={sectionHref}>{sectionTitle}</a><img src="/eagle/chevron-right.svg" alt="" width="9" height="14" /></>}<span aria-current="page">{title}</span></nav>
+        </div>
+        <div class="eagle-listing-divider" aria-hidden="true"><span></span></div>
+        <div class="eagle-listing-results"><div class:list={['eagle-column-body',{'eagle-column-copy':variant === 'content'}]}><slot /></div></div>
+      </section>
+    </div>
+  </div>
+  <script>
+    import { initializeLearningNavigation } from '../lib/learning-navigation';
+    initializeLearningNavigation();
+  </script>
+</BaseLayout>

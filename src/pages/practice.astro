@@ -1,0 +1,11 @@
+---
+import ColumnLayout from '../layouts/ColumnLayout.astro';
+import { practiceLinks } from '../data/navigation.mjs';
+import { practicePhotos } from '../data/site-content.mjs';
+---
+<ColumnLayout title="项目实践" sectionTitle="项目实践" sectionHref="/practice/" links={practiceLinks} description="星程计划的项目汇报、技术公益实践与现场交流。">
+  <p>把探索带到现场，通过项目分享、技术公益与面对面的交流，把学习中的方法带入实际问题。</p>
+  <h2>技术公益实践</h2><p>以下照片记录了项目汇报、CCF 技术公益马拉松最佳技术奖展示与现场交流。</p>
+  {practicePhotos.map(photo=><figure><img src={photo.src} alt={photo.alt} loading="lazy" /><figcaption>{photo.caption}</figcaption></figure>)}
+  <p>更多交流与现场影像见<a href="/events/">活动记录</a>。</p>
+</ColumnLayout>

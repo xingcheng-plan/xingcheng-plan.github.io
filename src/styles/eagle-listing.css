@@ -1,0 +1,50 @@
+/* Shared column frame for every interior page, based on EAGLE's introduction
+ * template. List rows preserve the title/date structure of /latestnews;
+ * content type never changes the frame's geometry or banner spacing.
+ */
+.eagle-listing-banner{display:block;width:100%;height:auto;border-radius:0}
+.eagle-listing-mobile-nav{display:none}
+.eagle-listing{margin:50px 0;padding:0 10px;color:#333}
+.eagle-listing-inner{display:flex;gap:0;max-width:1400px;width:100%;margin:0 auto;padding:10px 0}
+.eagle-listing-sidebar{display:flex;flex-direction:column;gap:20px;width:30%;min-width:320px;padding:10px}
+.eagle-listing-sidebar-title{min-height:105px;padding:10px;background:url('/eagle/sidebar-title.png') no-repeat center center}
+.eagle-listing-sidebar-title h2{margin:30px 0 0;font-size:28px;font-weight:500;line-height:28px;color:#fff;text-align:center}
+.eagle-listing-sidebar-links{display:flex;flex-direction:column;align-items:center;gap:0;margin-top:-20px;padding:0 10px 10px;background:url('/eagle/sidebar-base.jpg') repeat-y center center}
+.eagle-listing-sidebar-links>a{display:block;flex-shrink:0;width:300px;height:65px;padding:25px 20px 22px 90px;color:#003f88;font-size:18px;font-weight:400;line-height:18px;text-decoration:none;transition:background-image .3s ease-in-out}
+.eagle-listing-sidebar-links>a[aria-current],.eagle-listing-sidebar-links>a:hover,.eagle-listing-sidebar-links>a:focus-visible{background:url('/eagle/sidebar-active.jpg') no-repeat center center}
+.eagle-listing-content{display:flex;flex-direction:column;gap:20px;min-width:0;width:70%;padding:10px}
+.eagle-listing-heading{display:flex;align-items:flex-start;gap:0;height:66px;padding:10px}
+.eagle-listing-heading-inner{width:33.3333%;padding:10px}
+.eagle-listing-heading h1{height:24px;margin:0;color:#000;font-size:24px;font-weight:400;line-height:24px;white-space:nowrap}
+.eagle-listing-breadcrumb{display:flex;justify-content:flex-end;align-items:center;flex:1;gap:16px;margin-top:8px;padding:10px;font-size:12px;font-weight:400;line-height:18px;white-space:nowrap;color:#000}
+.eagle-listing-breadcrumb a{color:#000;text-decoration:none;transition:color .3s}
+.eagle-listing-breadcrumb a:hover{color:#003f88}
+.eagle-listing-breadcrumb img{display:block;flex-shrink:0;width:9px;height:14px}
+.eagle-listing-divider{height:31px;flex-shrink:0;margin-top:-40px;padding:15px 0}
+.eagle-listing-divider>span{display:block;width:100%;height:1px;background:#ccc}
+.eagle-listing-results{padding:10px}
+.eagle-listing-rows{display:grid;grid-template-columns:minmax(0,1fr);row-gap:25px;list-style:none;padding:0;margin:0}
+.eagle-listing-row{display:flow-root;overflow:hidden;margin:0;padding:0;min-width:0;border-bottom:1px solid #ededed;transition:border-color .3s}
+.eagle-listing-row:hover,.eagle-listing-row:focus-within{border-bottom-color:#003f88}
+.eagle-listing-row h2{float:left;max-width:calc(100% - 120px);overflow:hidden;margin:0 0 10px;font-size:20px;font-weight:400;line-height:30px;white-space:nowrap;text-overflow:ellipsis;color:#333}
+.eagle-listing-row h2 a{color:#003f88;text-decoration:none;line-height:inherit}
+.eagle-listing-row h2 a:hover{text-decoration:underline}
+.eagle-listing-row h2 a:focus-visible{outline-offset:-1px;text-decoration:underline}
+.eagle-listing-date{float:right;width:100px;margin:0 0 10px;font-size:16px;font-weight:400;line-height:30px;color:#666}
+.eagle-listing-count{margin:12px 0 0;text-align:right;color:#666;font-size:16px;font-weight:400;line-height:24px}
+.eagle-listing .event-empty{padding:15px 0;margin:0;color:#54595f;font-size:16px;line-height:30px}
+@media(max-width:1024px){
+ .eagle-listing-breadcrumb{display:none}
+ .eagle-listing-heading-inner{width:100%}
+ .eagle-listing-row h2{max-width:100%;white-space:normal}
+ .eagle-listing-date{clear:both}
+}
+@media(max-width:767px){
+ .eagle-listing-mobile-nav{display:flex;flex-direction:column;padding:10px}
+ .eagle-listing-mobile-nav>a{display:block;height:40px;padding:10px;border:2px solid #fff;background:#e1e5eb;color:#003f88;font-size:16px;font-weight:400;line-height:16px;text-align:center;text-decoration:none}
+ .eagle-listing-mobile-nav>a[aria-current],.eagle-listing-mobile-nav>a:hover{background:#003f88;color:#fff}
+ .eagle-listing-sidebar{display:none}
+ .eagle-listing-content{width:100%}
+ .eagle-listing-heading h1{height:auto;min-height:24px;white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){.eagle-listing-row,.eagle-listing-breadcrumb a,.eagle-listing-sidebar-links>a{transition:none}}

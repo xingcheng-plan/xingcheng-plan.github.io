@@ -1,0 +1,23 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import '../styles/eagle-article.css';
+
+interface Props { title: string; description: string; image: string; }
+const { title, description, image } = Astro.props;
+---
+<BaseLayout title={title} description={description} image={image}>
+  <article class="eagle-news" aria-labelledby="news-title">
+    <nav class="eagle-news-breadcrumb" aria-label="面包屑">
+      <span>当前位置：</span>
+      <a href="/">首页<img src="/eagle/chevron-right.svg" alt="" width="14" height="14" /></a>
+      <a href="/events/">活动记录<img src="/eagle/chevron-right.svg" alt="" width="14" height="14" /></a>
+      <a href="/events/">全部活动</a>
+    </nav>
+    <hr class="eagle-news-rule" />
+    <div class="eagle-news-container">
+      <h1 id="news-title" class="eagle-news-title">{title}</h1>
+      <div class="eagle-news-body"><slot /></div>
+    </div>
+    <nav class="eagle-news-navigation" aria-label="文章导航"><a href="/events/">返回活动列表</a><a href="/learn/">查看学习路线</a></nav>
+  </article>
+</BaseLayout>

@@ -1,0 +1,1600 @@
+{
+  "source": "https://eagle.zju.edu.cn/",
+  "captured": "2026-11-27",
+  "deviceScaleFactor": 1,
+  "toleranceCssPx": 0.6,
+  "viewports": {
+    "390": {
+      "utility": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 24
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "header": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 76
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgb(0, 63, 136)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "brandOuter": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 76
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s, 0.3s, 0.3s, 0.4s"
+        }
+      },
+      "brandRow": {
+        "rect": {
+          "x": 10,
+          "y": 0,
+          "width": 370,
+          "height": 76
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "0px",
+          "paddingBottom": "10px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "logo": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "search": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "searchInput": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "10px",
+          "paddingTop": "16px",
+          "paddingRight": "0px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "10px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "searchButton": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s"
+        }
+      },
+      "navBand": {
+        "rect": {
+          "x": 339.109375,
+          "y": 16,
+          "width": 42.890625,
+          "height": 43
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "10px",
+          "backgroundColor": "rgb(0, 63, 136)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s, 0.3s, 0.3s, 0.4s"
+        }
+      },
+      "navInner": {
+        "rect": {
+          "x": 344.109375,
+          "y": 11,
+          "width": 2.890625,
+          "height": 53
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "0px",
+          "paddingBottom": "10px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "nav": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "navLink": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "lineHeight": "20px",
+          "paddingTop": "13px",
+          "paddingRight": "20px",
+          "paddingBottom": "13px",
+          "paddingLeft": "20px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.4s"
+        }
+      },
+      "mobileToggle": {
+        "rect": {
+          "x": 344.109375,
+          "y": 21,
+          "width": 33,
+          "height": 33
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "33px",
+          "paddingTop": "5.5px",
+          "paddingRight": "5.5px",
+          "paddingBottom": "5.5px",
+          "paddingLeft": "5.5px",
+          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+          "borderRadius": "3px",
+          "opacity": "1",
+          "transitionDuration": "0.3s"
+        }
+      },
+      "carousel": {
+        "rect": {
+          "x": 0,
+          "y": 76,
+          "width": 390,
+          "height": 143
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "caption": {
+        "rect": {
+          "x": 0,
+          "y": 199.8125,
+          "width": 390,
+          "height": 19.1875
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "lineHeight": "19.2px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0.65)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "prev": {
+        "rect": {
+          "x": 0,
+          "y": 76,
+          "width": 58.5,
+          "height": 143
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "3px",
+          "opacity": "0.5",
+          "transitionDuration": "0.15s"
+        }
+      },
+      "next": {
+        "rect": {
+          "x": 331.5,
+          "y": 76,
+          "width": 58.5,
+          "height": 143
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "3px",
+          "opacity": "0.5",
+          "transitionDuration": "0.15s"
+        }
+      },
+      "indicatorBox": {
+        "rect": {
+          "x": 0,
+          "y": 213,
+          "width": 390,
+          "height": 26
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      }
+    },
+    "1024": {
+      "utility": {
+        "rect": {
+          "x": 0,
+          "y": 10,
+          "width": 1024,
+          "height": 24
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "header": {
+        "rect": {
+          "x": 0,
+          "y": 10,
+          "width": 1024,
+          "height": 128.65625
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "brandOuter": {
+        "rect": {
+          "x": 0,
+          "y": 10,
+          "width": 1024,
+          "height": 85.65625
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "10px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s, 0.3s, 0.3s, 0.4s"
+        }
+      },
+      "brandRow": {
+        "rect": {
+          "x": 20,
+          "y": 20,
+          "width": 984,
+          "height": 65.65625
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "0px",
+          "paddingBottom": "10px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "logo": {
+        "rect": {
+          "x": 30,
+          "y": 30,
+          "width": 336.234375,
+          "height": 45.65625
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "search": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "searchInput": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "10px",
+          "paddingTop": "16px",
+          "paddingRight": "0px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "10px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "searchButton": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s"
+        }
+      },
+      "navBand": {
+        "rect": {
+          "x": 0,
+          "y": 95.65625,
+          "width": 1024,
+          "height": 43
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "10px",
+          "backgroundColor": "rgb(0, 63, 136)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s, 0.3s, 0.3s, 0.4s"
+        }
+      },
+      "navInner": {
+        "rect": {
+          "x": 5,
+          "y": 90.65625,
+          "width": 984,
+          "height": 53
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "0px",
+          "paddingBottom": "10px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "nav": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "navLink": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "lineHeight": "20px",
+          "paddingTop": "13px",
+          "paddingRight": "20px",
+          "paddingBottom": "13px",
+          "paddingLeft": "20px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.4s"
+        }
+      },
+      "mobileToggle": {
+        "rect": {
+          "x": 480.5,
+          "y": 100.65625,
+          "width": 33,
+          "height": 33
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "33px",
+          "paddingTop": "5.5px",
+          "paddingRight": "5.5px",
+          "paddingBottom": "5.5px",
+          "paddingLeft": "5.5px",
+          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+          "borderRadius": "3px",
+          "opacity": "1",
+          "transitionDuration": "0.3s"
+        }
+      },
+      "carousel": {
+        "rect": {
+          "x": 0,
+          "y": 138.65625,
+          "width": 1024,
+          "height": 375.453125
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "caption": {
+        "rect": {
+          "x": 0,
+          "y": 485.3125,
+          "width": 1024,
+          "height": 28.796875
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "24px",
+          "fontWeight": "500",
+          "lineHeight": "28.8px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0.65)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "prev": {
+        "rect": {
+          "x": 0,
+          "y": 138.65625,
+          "width": 153.59375,
+          "height": 375.453125
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "3px",
+          "opacity": "0.5",
+          "transitionDuration": "0.15s"
+        }
+      },
+      "next": {
+        "rect": {
+          "x": 870.40625,
+          "y": 138.65625,
+          "width": 153.59375,
+          "height": 375.453125
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "3px",
+          "opacity": "0.5",
+          "transitionDuration": "0.15s"
+        }
+      },
+      "indicatorBox": {
+        "rect": {
+          "x": 0,
+          "y": 508.109375,
+          "width": 1024,
+          "height": 26
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      }
+    },
+    "1440": {
+      "utility": {
+        "rect": {
+          "x": 70,
+          "y": 10,
+          "width": 1300,
+          "height": 24
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "header": {
+        "rect": {
+          "x": 0,
+          "y": 10,
+          "width": 1440,
+          "height": 188
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "brandOuter": {
+        "rect": {
+          "x": 0,
+          "y": 10,
+          "width": 1440,
+          "height": 132
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "10px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s, 0.3s, 0.3s, 0.4s"
+        }
+      },
+      "brandRow": {
+        "rect": {
+          "x": 20,
+          "y": 20,
+          "width": 1400,
+          "height": 112
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "0px",
+          "paddingBottom": "10px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "logo": {
+        "rect": {
+          "x": 30,
+          "y": 43,
+          "width": 486,
+          "height": 66
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "search": {
+        "rect": {
+          "x": 990,
+          "y": 40,
+          "width": 330,
+          "height": 72
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "searchInput": {
+        "rect": {
+          "x": 990,
+          "y": 55,
+          "width": 250,
+          "height": 40
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "10px",
+          "paddingTop": "16px",
+          "paddingRight": "0px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "10px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "searchButton": {
+        "rect": {
+          "x": 1248,
+          "y": 40,
+          "width": 72,
+          "height": 72
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s"
+        }
+      },
+      "navBand": {
+        "rect": {
+          "x": 0,
+          "y": 142,
+          "width": 1440,
+          "height": 56
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "10px",
+          "backgroundColor": "rgb(0, 63, 136)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s, 0.3s, 0.3s, 0.4s"
+        }
+      },
+      "navInner": {
+        "rect": {
+          "x": 5,
+          "y": 137,
+          "width": 1400,
+          "height": 66
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "0px",
+          "paddingBottom": "10px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "nav": {
+        "rect": {
+          "x": 5,
+          "y": 147,
+          "width": 1400,
+          "height": 46
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "navLink": {
+        "rect": {
+          "x": 5,
+          "y": 147,
+          "width": 175,
+          "height": 46
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "lineHeight": "20px",
+          "paddingTop": "13px",
+          "paddingRight": "20px",
+          "paddingBottom": "13px",
+          "paddingLeft": "20px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.4s"
+        }
+      },
+      "mobileToggle": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "33px",
+          "paddingTop": "5.5px",
+          "paddingRight": "5.5px",
+          "paddingBottom": "5.5px",
+          "paddingLeft": "5.5px",
+          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+          "borderRadius": "3px",
+          "opacity": "1",
+          "transitionDuration": "0.3s"
+        }
+      },
+      "carousel": {
+        "rect": {
+          "x": 0,
+          "y": 198,
+          "width": 1440,
+          "height": 528
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "caption": {
+        "rect": {
+          "x": 0,
+          "y": 697.203125,
+          "width": 1440,
+          "height": 28.796875
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "24px",
+          "fontWeight": "500",
+          "lineHeight": "28.8px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0.65)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "prev": {
+        "rect": {
+          "x": 0,
+          "y": 198,
+          "width": 216,
+          "height": 528
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "3px",
+          "opacity": "0.5",
+          "transitionDuration": "0.15s"
+        }
+      },
+      "next": {
+        "rect": {
+          "x": 1224,
+          "y": 198,
+          "width": 216,
+          "height": 528
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "3px",
+          "opacity": "0.5",
+          "transitionDuration": "0.15s"
+        }
+      },
+      "indicatorBox": {
+        "rect": {
+          "x": 0,
+          "y": 720,
+          "width": 1440,
+          "height": 26
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      }
+    },
+    "1920": {
+      "utility": {
+        "rect": {
+          "x": 310,
+          "y": 10,
+          "width": 1300,
+          "height": 24
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "header": {
+        "rect": {
+          "x": 0,
+          "y": 10,
+          "width": 1920,
+          "height": 188
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "brandOuter": {
+        "rect": {
+          "x": 0,
+          "y": 10,
+          "width": 1920,
+          "height": 132
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "10px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s, 0.3s, 0.3s, 0.4s"
+        }
+      },
+      "brandRow": {
+        "rect": {
+          "x": 210,
+          "y": 20,
+          "width": 1500,
+          "height": 112
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "0px",
+          "paddingBottom": "10px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "logo": {
+        "rect": {
+          "x": 220,
+          "y": 40.5625,
+          "width": 522,
+          "height": 70.875
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "search": {
+        "rect": {
+          "x": 1220,
+          "y": 40,
+          "width": 355,
+          "height": 72
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "searchInput": {
+        "rect": {
+          "x": 1220,
+          "y": 55,
+          "width": 275,
+          "height": 40
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "10px",
+          "paddingTop": "16px",
+          "paddingRight": "0px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "10px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "searchButton": {
+        "rect": {
+          "x": 1503,
+          "y": 40,
+          "width": 72,
+          "height": 72
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s"
+        }
+      },
+      "navBand": {
+        "rect": {
+          "x": 0,
+          "y": 142,
+          "width": 1920,
+          "height": 56
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "10px",
+          "paddingBottom": "10px",
+          "paddingLeft": "10px",
+          "backgroundColor": "rgb(0, 63, 136)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.3s, 0.3s, 0.3s, 0.4s"
+        }
+      },
+      "navInner": {
+        "rect": {
+          "x": 225,
+          "y": 137,
+          "width": 1440,
+          "height": 66
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "10px",
+          "paddingRight": "0px",
+          "paddingBottom": "10px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "nav": {
+        "rect": {
+          "x": 225,
+          "y": 147,
+          "width": 1440,
+          "height": 46
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "navLink": {
+        "rect": {
+          "x": 225,
+          "y": 147,
+          "width": 180,
+          "height": 46
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "lineHeight": "20px",
+          "paddingTop": "13px",
+          "paddingRight": "20px",
+          "paddingBottom": "13px",
+          "paddingLeft": "20px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0.4s"
+        }
+      },
+      "mobileToggle": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "33px",
+          "paddingTop": "5.5px",
+          "paddingRight": "5.5px",
+          "paddingBottom": "5.5px",
+          "paddingLeft": "5.5px",
+          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+          "borderRadius": "3px",
+          "opacity": "1",
+          "transitionDuration": "0.3s"
+        }
+      },
+      "carousel": {
+        "rect": {
+          "x": 0,
+          "y": 198,
+          "width": 1920,
+          "height": 704
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "caption": {
+        "rect": {
+          "x": 0,
+          "y": 873.203125,
+          "width": 1920,
+          "height": 28.796875
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "24px",
+          "fontWeight": "500",
+          "lineHeight": "28.8px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0.65)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      },
+      "prev": {
+        "rect": {
+          "x": 0,
+          "y": 198,
+          "width": 288,
+          "height": 704
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "3px",
+          "opacity": "0.5",
+          "transitionDuration": "0.15s"
+        }
+      },
+      "next": {
+        "rect": {
+          "x": 1632,
+          "y": 198,
+          "width": 288,
+          "height": 704
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "3px",
+          "opacity": "0.5",
+          "transitionDuration": "0.15s"
+        }
+      },
+      "indicatorBox": {
+        "rect": {
+          "x": 0,
+          "y": 896,
+          "width": 1920,
+          "height": 26
+        },
+        "styles": {
+          "fontFamily": "\"Microsoft YaHei\", 微软雅黑, SimSun, 宋体, \"Lucida Grande\", Tahoma, Arial, Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderRadius": "0px",
+          "opacity": "1",
+          "transitionDuration": "0s"
+        }
+      }
+    }
+  }
+}

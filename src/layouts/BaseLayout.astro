@@ -1,30 +1,19 @@
 ---
 import '../styles/global.css';
+import '../styles/eagle-shell.css';
+import { siteNavigation as nav } from '../data/navigation.mjs';
 
-interface Props {
-  title: string;
-  description: string;
-  image?: string;
-  paged?: boolean;
-}
-
-const { title, description, image = '/images/training-room-01.webp', paged = false } = Astro.props;
+interface Props { title: string; description: string; image?: string; home?: boolean; }
+const { title, description, image = '/images/training-room-01.webp', home = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const socialImage = new URL(image, Astro.site).toString();
-const nav = [
-  { href: '/', label: '首页' },
-  { href: '/learn/', label: '学习路线' },
-  { href: '/events/', label: '活动记录' },
-  { href: '/about/', label: '关于星程' },
-];
 ---
-
 <!doctype html>
-<html lang="zh-CN" class:list={{ 'snap-home': paged }}>
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#0d3147" />
+    <meta name="theme-color" content="#003f88" />
     <meta name="description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
@@ -37,62 +26,93 @@ const nav = [
   <body>
     <a class="skip-link" href="#main">跳转到正文</a>
     <div class="site-shell">
-      <header class="site-header">
-        <div class="container nav-row">
-          <a class="brand" href="/" aria-label="星程计划，返回首页">
-            <img class="lab-logo" src="/images/brand/lab-logo.png" alt="实验室标志" width="100" height="59" />
-            <span class="brand-copy"><strong>星程计划</strong><small>XINGCHENG PLAN</small></span>
-          </a>
-          <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" data-nav-toggle>菜单 <span aria-hidden="true">☰</span></button>
-          <nav id="primary-nav" aria-label="主导航">
-            <ul class="nav-links">
-              {nav.map((item) => <li><a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : undefined}>{item.label}</a></li>)}
-            </ul>
-          </nav>
+      <div class="eagle-utility" data-menu-background>
+        <a href="https://eagle.zju.edu.cn/" target="_blank" rel="noopener noreferrer">实验室主页</a>
+        <span aria-hidden="true">｜</span>
+        <a href="https://github.com/xingcheng-plan/xingcheng-plan" target="_blank" rel="noopener noreferrer">成员资料（需权限）</a>
+      </div>
+      <header class="eagle-header" id="top">
+        <div class="eagle-brand-outer" data-menu-background>
+          <div class="eagle-brand-shell">
+            <div class="eagle-brand-row">
+              <div class="eagle-brand-column">
+                <a class="brand" href="/" aria-label="星程计划，返回首页"><img class="eagle-wordmark" src="/eagle/logo.jpg" alt="浙江大学创新软件研发中心 EAGLE-Lab" width="1620" height="220" fetchpriority="high" /></a>
+              </div>
+              <div class="eagle-search-column">
+                <form class="eagle-search" action="/events/" method="get" role="search" aria-label="搜索星程活动">
+                  <div class="eagle-search-input-wrap"><label class="sr-only" for="site-search">搜索星程活动</label><input id="site-search" class="eagle-search-input" type="search" name="search" placeholder="请输入关键词查询" maxlength="100" /></div>
+                  <button class="eagle-search-submit" type="submit" aria-label="搜索星程活动"><img src="/eagle/search.svg" alt="" width="24" height="24" /></button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="eagle-nav-band">
+          <div class="eagle-nav-shell">
+            <div class="eagle-nav-inner">
+              <button class="eagle-menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="打开主导航菜单" data-nav-toggle><img class="menu-open-icon" src="/eagle/menu.svg" alt="" width="22" height="22" /><img class="menu-close-icon" src="/eagle/close.svg" alt="" width="22" height="22" hidden /></button>
+              <nav id="primary-nav" class="eagle-nav" aria-label="主导航">
+                <ul class="eagle-nav-list">{nav.map((item, index) => {
+                  const current = Astro.url.pathname === item.href;
+                  const active = current || (!item.external && item.href !== '/' && !item.href.includes('#') && Astro.url.pathname.startsWith(item.href));
+                  return <li class:list={{ 'has-children': Boolean(item.children) }}>
+                    <a class:list={['eagle-nav-link', { 'desktop-parent-link': Boolean(item.children) }]} href={item.href} data-active={active ? 'true' : undefined} aria-current={current ? 'page' : undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined}>{item.label}</a>
+                    {item.children && <><button class="eagle-nav-link mobile-parent-toggle" type="button" aria-expanded="false" aria-controls={`submenu-${index}`}>{item.label}</button><ul class="eagle-submenu" id={`submenu-${index}`}>{item.children.map(child => <li><a href={child.href}>{child.label}</a></li>)}</ul></>}
+                  </li>;
+                })}</ul>
+              </nav>
+            </div>
+          </div>
         </div>
       </header>
-      <main id="main" class:list={{ 'home-page': paged }}><slot /></main>
-      {!paged && <footer class="site-footer">
-        <div class="container footer-grid">
-          <div>
-            <div class="footer-brand"><img class="lab-logo" src="/images/brand/lab-logo.png" alt="实验室标志" width="100" height="59" /><strong>星程计划</strong></div>
-            <p>保持好奇，动手实践，认真复盘。</p>
-          </div>
-          <div>
-            <strong>继续探索</strong>
-            <a href="/learn/">学习路线</a>
-            <a href="/events/">活动记录</a>
-          </div>
-          <div>
-            <strong>成员入口</strong>
-            <a href="https://github.com/xingcheng-plan/xingcheng-plan" target="_blank" rel="noopener noreferrer">项目资料库 <span class="muted">（需 GitHub 权限）</span></a>
-          </div>
+      <main id="main" tabindex="-1" class:list={{ 'home-page': home }}><slot /></main>
+      <footer class="site-footer eagle-footer" data-menu-background>
+        <div class="eagle-footer-inner">
+          <div class="eagle-footer-project"><img class="eagle-footer-wordmark" src="/eagle/logo-white.jpg" alt="浙江大学创新软件研发中心 EAGLE-Lab" width="1620" height="220" loading="lazy" /><h2>星程计划</h2><p>面向本科生的科研训练与成长项目</p><p>保持好奇，动手实践，认真复盘。</p><p>成员资料与作业归档需 GitHub 权限访问。</p></div>
+          <div class="eagle-footer-links"><h2>相关入口</h2><ul><li><a href="/learn/">学习路线</a></li><li><a href="/events/">活动记录</a></li><li><a href="/about/">关于星程</a></li><li><a href="/practice/">项目实践</a></li><li><a href="/team/">团队生活</a></li><li><a href="/members/">成员资料</a></li><li><a href="https://eagle.zju.edu.cn/" target="_blank" rel="noopener noreferrer">实验室主页</a></li></ul></div>
+          <figure class="eagle-footer-qr"><img src="/eagle/qrcode.png" alt="浙江大学创新软件研发中心微信公众号二维码" width="258" height="258" loading="lazy" /><figcaption>实验室微信公众号</figcaption></figure>
         </div>
-        <div class="container footer-bottom"><span>© {new Date().getFullYear()} 星程计划</span><span>面向学习与实践的开放窗口</span></div>
-      </footer>}
+        <div class="eagle-copyright">Copyright © {new Date().getFullYear()} 星程计划</div>
+        <a class="eagle-back-top" href="#top">返回顶部</a>
+      </footer>
     </div>
     <script>
-      const toggle = document.querySelector<HTMLButtonElement>('[data-nav-toggle]');
-      const header = document.querySelector<HTMLElement>('.site-header');
-      function closeMenu() {
-        toggle?.setAttribute('aria-expanded', 'false');
-        header?.removeAttribute('data-menu-open');
+      const header = document.querySelector<HTMLElement>('.eagle-header')!;
+      const toggle = header.querySelector<HTMLButtonElement>('[data-nav-toggle]')!;
+      const nav = header.querySelector<HTMLElement>('#primary-nav')!;
+      const narrow = window.matchMedia('(max-width: 1024px)');
+      const main = document.querySelector<HTMLElement>('main')!;
+      const backgrounds = [...document.querySelectorAll<HTMLElement>('[data-menu-background]')];
+      function closeMenu(restoreFocus = false) {
+        header.removeAttribute('data-menu-open');
+        toggle.setAttribute('aria-expanded', 'false');toggle.setAttribute('aria-label', '打开主导航菜单');
+        toggle.querySelector<HTMLElement>('.menu-open-icon')!.hidden = false;toggle.querySelector<HTMLElement>('.menu-close-icon')!.hidden = true;
+        document.body.classList.remove('eagle-menu-open');main.inert = false;backgrounds.forEach(e => { e.inert = false; });
+        if (restoreFocus) toggle.focus();
       }
-      toggle?.addEventListener('click', () => {
-        const open = toggle.getAttribute('aria-expanded') !== 'true';
-        toggle.setAttribute('aria-expanded', String(open));
-        header?.toggleAttribute('data-menu-open', open);
+      toggle.addEventListener('click', () => {
+        if (toggle.getAttribute('aria-expanded') === 'true') { closeMenu(true); return; }
+        header.setAttribute('data-menu-open','');toggle.setAttribute('aria-expanded','true');toggle.setAttribute('aria-label','关闭主导航菜单');
+        toggle.querySelector<HTMLElement>('.menu-open-icon')!.hidden = true;toggle.querySelector<HTMLElement>('.menu-close-icon')!.hidden = false;
+        document.body.classList.add('eagle-menu-open');main.inert = true;backgrounds.forEach(e => { e.inert = true; });
       });
-      document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && toggle?.getAttribute('aria-expanded') === 'true') {
-          closeMenu(); toggle.focus();
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+          if (toggle.getAttribute('aria-expanded') === 'true') { event.preventDefault();closeMenu(true); }
+        }
+        if (event.key === 'Tab' && toggle.getAttribute('aria-expanded') === 'true') {
+          const controls = [toggle,...nav.querySelectorAll<HTMLElement>('a,button')].filter(e => e.getClientRects().length > 0);
+          if (event.shiftKey && document.activeElement === controls[0]) { event.preventDefault();controls.at(-1)?.focus(); }
+          else if (!event.shiftKey && document.activeElement === controls.at(-1)) { event.preventDefault();toggle.focus(); }
         }
       });
-      document.addEventListener('click', (event) => {
-        if (event.target instanceof Node && !header?.contains(event.target)) closeMenu();
-      });
-      header?.querySelectorAll('nav a').forEach(link => link.addEventListener('click', closeMenu));
-      window.matchMedia('(min-width: 681px)').addEventListener('change', closeMenu);
+      nav.querySelectorAll<HTMLButtonElement>('.mobile-parent-toggle').forEach(button => button.addEventListener('click', () => {
+        const expanded = button.getAttribute('aria-expanded') === 'true';button.setAttribute('aria-expanded',String(!expanded));button.parentElement?.toggleAttribute('data-submenu-open',!expanded);
+      }));
+      nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => closeMenu()));
+      narrow.addEventListener('change', () => closeMenu());
+      const input = document.querySelector<HTMLInputElement>('#site-search');
+      if (input) input.value = (new URLSearchParams(location.search).get('search') ?? '').slice(0,100);
     </script>
   </body>
 </html>

@@ -1,0 +1,19 @@
+---
+import ColumnLayout from '../../layouts/ColumnLayout.astro';
+import { phases } from '../../data/roadmap.mjs';
+import { learningLinks } from '../../data/navigation.mjs';
+type Phase = (typeof phases)[number];
+interface Props { phase: Phase; index: number; }
+export function getStaticPaths(){return phases.map((phase,index)=>({params:{phase:phase.number},props:{phase,index}}));}
+const { phase, index }=Astro.props;
+---
+<ColumnLayout title={phase.title} sectionTitle="学习路线" sectionHref="/learn/" links={learningLinks} description={phase.summary}>
+  <p>第 {phase.number} 阶段 · Stage {phase.stages[0]}–{phase.stages.at(-1)}</p>
+  <p>{phase.summary}</p>
+  <h2>学习重点</h2><ul>{phase.focus.map(item=><li>{item}</li>)}</ul>
+  <h2>材料与作业</h2><p>阶段资料与作业归档可从<a href="/members/">成员资料</a>进入。访问内部资料库需要已有 GitHub 权限。</p>
+  <nav class="eagle-column-pagination" aria-label="学习阶段导航">
+    {index>0 ? <a href={`/learn/${phases[index-1].number}/`}>上一阶段：{phases[index-1].title}</a> : <a href="/learn/">返回路线概览</a>}
+    {index<phases.length-1 ? <a href={`/learn/${phases[index+1].number}/`}>下一阶段：{phases[index+1].title}</a> : <a href="/learn/">返回路线概览</a>}
+  </nav>
+</ColumnLayout>

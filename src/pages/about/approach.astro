@@ -1,0 +1,10 @@
+---
+import ColumnLayout from '../../layouts/ColumnLayout.astro';
+import { aboutLinks } from '../../data/navigation.mjs';
+---
+<ColumnLayout title="学习理念" sectionTitle="关于星程" sectionHref="/about/" links={aboutLinks} description="星程计划的学习理念：建立框架、动手验证与共同成长。">
+  <p>让学习与实践相互照亮，在真实任务中积累能力。</p>
+  <h2>建立框架</h2><p>从 Python 到大模型和 Agent，用阶段路线梳理核心概念。查看<a href="/learn/">学习路线</a>，选择适合自己基础的起点。</p>
+  <h2>动手验证</h2><p>通过作业、项目与打榜，把想法放到真实问题中检验。项目实践与学习过程相互连接，帮助理解知识的适用范围。</p>
+  <h2>共同成长</h2><p>在导师交流、活动分享与阶段复盘中不断修正方向。活动记录保留了见面会日程、照片和现场录像，便于回顾交流内容。</p>
+</ColumnLayout>

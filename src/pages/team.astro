@@ -1,0 +1,10 @@
+---
+import ColumnLayout from '../layouts/ColumnLayout.astro';
+import { teamLinks } from '../data/navigation.mjs';
+import { teamPhotos } from '../data/site-content.mjs';
+---
+<ColumnLayout title="团队生活" sectionTitle="团队生活" sectionHref="/team/" links={teamLinks} description="星程计划的团队生活照片，记录学习之外的交流与舞台时刻。">
+  <p>学习之外，也有一起登台和交流的时刻。这里保留星程同学们的团队生活影像。</p>
+  {teamPhotos.map(photo=><figure><img src={photo.src} alt={photo.alt} loading="lazy" /><figcaption>{photo.caption}</figcaption></figure>)}
+  <p>一起学习与交流的活动内容可在<a href="/events/">活动记录</a>中查看。</p>
+</ColumnLayout>

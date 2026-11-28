@@ -1,0 +1,11 @@
+---
+import ColumnLayout from '../layouts/ColumnLayout.astro';
+import { memberLinks, memberRepository } from '../data/navigation.mjs';
+import { learningResources } from '../data/site-content.mjs';
+---
+<ColumnLayout title="资料入口" sectionTitle="成员资料" sectionHref="/members/" links={memberLinks} description="星程计划的成员资料库、学习资源与暑期打榜入口。">
+  <h2>项目资料库</h2><p>学习材料、作业与内部资源仍集中保存在原有 GitHub 仓库。成员登录并拥有访问权限后，可查看完整材料与作业归档。</p>
+  <p><a href={memberRepository} target="_blank" rel="noopener noreferrer">进入成员资料库（需 GitHub 权限）</a></p>
+  <h2>学习资源</h2><ul class="eagle-column-resource-list">{learningResources.map(resource=><li><a href={resource.href} target="_blank" rel="noopener noreferrer">{resource.title}</a><p>{resource.description}</p></li>)}</ul>
+  <h2>学习安排</h2><p>从<a href="/learn/">学习路线</a>查看六个阶段的范围与重点；交流内容和录像见<a href="/events/">活动记录</a>。</p>
+</ColumnLayout>

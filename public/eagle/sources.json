@@ -1,0 +1,57 @@
+{
+  "retrieved": "2026-11-27",
+  "source": "https://eagle.zju.edu.cn/",
+  "assets": [
+    {
+      "file": "logo.jpg",
+      "url": "https://eagle.zju.edu.cn/themes/stack/assets/temp/logo.jpg"
+    },
+    {
+      "file": "logo-white.jpg",
+      "url": "https://eagle.zju.edu.cn/themes/stack/assets/temp/logo_white.jpg"
+    },
+    {
+      "file": "campus-outline.png",
+      "url": "https://eagle.zju.edu.cn/themes/stack/assets/temp/icon_zdm.png"
+    },
+    {
+      "file": "qrcode.png",
+      "url": "https://eagle.zju.edu.cn/themes/stack/assets/temp/qrcode.png"
+    },
+    {
+      "file": "bootstrap.bundle.min.js",
+      "url": "https://eagle.zju.edu.cn/themes/stack/assets/js/bootstrap.bundle.min.js"
+    },
+    {
+      "file": "news-banner.jpg",
+      "url": "https://eagle.zju.edu.cn/storage/app/uploads/public/68d/3a1/2e8/68d3a12e8318c032520758.jpg"
+    },
+    {
+      "file": "sidebar-title.png",
+      "url": "https://eagle.zju.edu.cn/themes/stack/assets/temp/left_btbj.png"
+    },
+    {
+      "file": "sidebar-active.jpg",
+      "url": "https://eagle.zju.edu.cn/themes/stack/assets/temp/left_lsbj.jpg"
+    },
+    {
+      "file": "sidebar-base.jpg",
+      "url": "https://eagle.zju.edu.cn/themes/stack/assets/temp/left_bsbj.jpg"
+    },
+    {
+      "file": "campus-banner.jpg",
+      "url": "https://eagle.zju.edu.cn/storage/app/uploads/public/68c/267/b3c/68c267b3c20e8354100241.jpg",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "icons": "Serialized original source DOM SVGs and Bootstrap carousel background images. No replacement artwork.",
+  "listing": {
+    "source": "https://eagle.zju.edu.cn/latestnews",
+    "css": "https://eagle.zju.edu.cn/themes/stack/assets/css/post-928.css",
+    "chevron": "Serialized original source breadcrumb SVG"
+  },
+  "contentColumns": {
+    "source": "https://eagle.zju.edu.cn/laboratory-introduction",
+    "retrieved": "2026-11-28"
+  }
+}

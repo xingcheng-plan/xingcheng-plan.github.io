@@ -1,0 +1,11 @@
+---
+import ColumnLayout from '../../layouts/ColumnLayout.astro';
+import VideoCard from '../../components/VideoCard.astro';
+import { eventLinks } from '../../data/navigation.mjs';
+import { meetingVideos } from '../../data/meeting.mjs';
+---
+<ColumnLayout title="现场录像" sectionTitle="活动记录" sectionHref="/events/" links={eventLinks} description="星程计划第二期新生见面会的两段现场录像。">
+  <p>本页收录星程计划第二期新生见面会的两段现场录像。点击封面后开始加载，建议使用稳定网络观看。</p>
+  <div class="eagle-column-recordings">{meetingVideos.map(video=><VideoCard video={video} />)}</div>
+  <p>录像为活动现场片段，未覆盖时刻表中的全部环节。完整日程与照片见<a href="/events/2026-09-13-meeting/">第二期新生见面会记录</a>。</p>
+</ColumnLayout>
