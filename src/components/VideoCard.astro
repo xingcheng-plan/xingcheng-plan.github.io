@@ -42,6 +42,7 @@ const isHls = source.src?.endsWith('.m3u8') ?? false;
     <span class="eyebrow">{video.duration} · 现场影像</span>
     <h3>{video.title}</h3>
     <p>{video.description}</p>
+    {source.playable && <p class="video-accessibility-note">本录像尚未提供经过核对的字幕与完整文字稿。<a href="/accessibility/#recordings">查看录像使用说明与反馈方式</a></p>}
     {source.playable && <a href={source.src} target="_blank" rel="noopener noreferrer">{isHls ? '打开播放源链接 ↗' : '打开视频原链接 ↗'}</a>}
   </div>
 </article>
@@ -59,6 +60,9 @@ const isHls = source.src?.endsWith('.m3u8') ?? false;
     button.addEventListener('click', async () => {
       button.hidden = true;
       video.hidden = false;
+      // The activated poster disappears; keep keyboard users at the player.
+      video.tabIndex = 0;
+      video.focus({ preventScroll: true });
 
       if (video.canPlayType('application/vnd.apple.mpegurl')) {
         video.src = src;

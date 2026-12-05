@@ -1,0 +1,15 @@
+/* Native accessibility, independent of any optional upstream toolbar. */
+.skip-link{z-index:100}
+.eagle-rotation,.eagle-rotation:focus{position:absolute;top:12px;right:12px;width:auto;height:auto;min-height:44px;margin:0;padding:8px 14px;overflow:visible;clip-path:none;white-space:normal;border:2px solid #fff;border-radius:3px;background:#003f88;color:#fff;font-size:16px;line-height:24px;z-index:4;cursor:pointer}
+.eagle-rotation:disabled{opacity:1;cursor:default}
+.eagle-carousel .carousel-indicators button:focus-visible{outline:3px solid #9b5100;outline-offset:2px}
+.eagle-footer .accessibility-link{display:inline-block;margin-inline-start:20px;text-decoration:underline;text-underline-offset:4px;min-height:24px}
+.eagle-copyright{height:auto}
+.eagle-column-copy a{text-decoration:underline;text-underline-offset:3px}
+.eagle-nav-list>li[data-submenu-dismissed]>.eagle-submenu{display:none}
+.video-accessibility-note{margin:12px 0;font-size:16px;line-height:1.8;color:#333}
+.video-accessibility-note a{text-decoration:underline;text-underline-offset:3px}
+.accessibility-help h2{margin-top:1.6em}
+.accessibility-help li{margin-block:.5em}
+.accessibility-help kbd{font:inherit;padding:0 .25em;border:1px solid #aaa;border-radius:3px;background:#fff}
+@media(max-width:768px){.eagle-rotation,.eagle-rotation:focus{top:8px;right:8px;max-width:70%;font-size:14px;padding:5px 10px}.eagle-footer .accessibility-link{display:block;margin:10px 0 0}}

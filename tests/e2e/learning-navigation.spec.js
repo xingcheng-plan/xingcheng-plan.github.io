@@ -30,7 +30,7 @@ test('stage switching preserves the document, sidebar and scroll with working hi
   await page.keyboard.press('Enter');
   await expect(page.locator('main h1')).toHaveText('Agent 核心方法');
   await expect(page.locator('main h1')).toBeFocused();
-  await expect(page.getByRole('status')).toContainText('Agent 核心方法');
+  await expect(page.getByRole('status', { name: '学习阶段切换状态' })).toContainText('Agent 核心方法');
 });
 
 test('phone stage links preserve scroll and the URL remains directly reloadable', async ({ page }) => {

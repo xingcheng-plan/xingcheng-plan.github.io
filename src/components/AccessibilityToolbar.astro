@@ -1,0 +1,29 @@
+---
+const tools = [
+  ['reset','重置','reflash1'], ['sound','声音','sound_big'], ['reading','阅读方式','vol_normal'],
+  ['enlarge','放大','enlarge1'], ['shrink','缩小','small1'], ['pointer','大鼠标','reflash2'],
+  ['guides','光标','cursor1'], ['screen','显示屏','screen1'], ['exit','退出','exit1'],
+];
+---
+<section class="assist-toolbar" aria-label="无障碍辅助工具" id="assist-toolbar" hidden>
+  <div class="assist-tools">
+    {tools.map(([action,label,icon]) => <button type="button" data-assist={action} aria-pressed={['sound','pointer','guides','screen'].includes(action) ? 'false' : undefined}>
+      <img src={`/eagle/accessibility/${icon}.svg`} alt="" width="38" height="38" />
+      <span>{label}</span>
+    </button>)}
+  </div>
+</section>
+<p class="sr-only" role="status" aria-atomic="true" data-assist-status></p>
+<div class="assist-guides" data-assist-guides hidden aria-hidden="true"><div class="assist-guide-x"></div><div class="assist-guide-y"></div></div>
+<aside class="assist-screen" aria-label="辅助阅读显示屏" data-assist-screen hidden>
+  <div class="assist-screen-controls">
+    <button type="button" data-screen-traditional aria-label="切换为繁体" aria-pressed="false">繁体</button>
+    <button type="button" data-screen-pinyin aria-label="拼音开关" aria-pressed="false">拼音</button>
+    <button type="button" data-screen-close aria-label="关闭显示屏">关闭</button>
+  </div>
+  <div class="assist-screen-content" tabindex="0" aria-label="放大的阅读内容"><p data-assist-text>将鼠标移到正文或使用键盘定位。</p></div>
+</aside>
+<script>
+  import { initializeAccessibilityToolbar } from '../lib/accessibility-toolbar';
+  initializeAccessibilityToolbar();
+</script>

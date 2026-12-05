@@ -28,6 +28,7 @@ export function initializeLearningNavigation() {
   const status = document.createElement('p');
   status.className = 'sr-only';
   status.setAttribute('role', 'status');
+  status.setAttribute('aria-label', '学习阶段切换状态');
   status.setAttribute('aria-atomic', 'true');
   document.body.append(status);
 

@@ -1,0 +1,30 @@
+import { expect, test } from '@playwright/test';
+import { mkdir } from 'node:fs/promises';
+
+test('screen reads image descriptions and provides traditional text, pinyin and independent close',async({page},testInfo)=>{
+  await page.setViewportSize({width:testInfo.project.name==='mobile'?390:1688,height:900});
+  await page.goto('/');
+  await page.getByRole('button',{name:'开启辅助工具',exact:true}).click();
+  const toolbar=page.getByRole('region',{name:'无障碍辅助工具'});
+  await toolbar.getByRole('button',{name:'显示屏',exact:true}).click();
+  const screen=page.getByRole('complementary',{name:'辅助阅读显示屏'});
+  const text=screen.locator('[data-assist-text]');
+  const photo=page.locator('.carousel-item.active img');
+  const alt=await photo.getAttribute('alt');
+  await photo.hover();
+  await expect(text).toHaveText(`图片：${alt}`);
+  await expect(screen).toHaveCSS('height','160px');
+  await mkdir('artifacts/assist-screen',{recursive:true});
+  await page.screenshot({path:`artifacts/assist-screen/${testInfo.project.name}.png`});
+  await screen.getByRole('button',{name:'切换为繁体',exact:true}).click();
+  await expect(text).toContainText('圖片');
+  await expect(screen.getByRole('button',{name:'切换为简体',exact:true})).toBeVisible();
+  await screen.getByRole('button',{name:'拼音开关',exact:true}).click();
+  await expect(text.locator('rt').first()).toHaveText('tú');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await screen.getByRole('button',{name:'关闭显示屏',exact:true}).click();
+  await expect(screen).toBeHidden();
+  await expect(toolbar).toBeVisible();
+  await expect(toolbar.getByRole('button',{name:'显示屏',exact:true})).toBeFocused();
+  await expect(toolbar.getByRole('button',{name:'显示屏',exact:true})).toHaveAttribute('aria-pressed','false');
+});

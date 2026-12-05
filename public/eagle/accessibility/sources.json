@@ -1,0 +1,10 @@
+{
+  "source": "https://eagle.zju.edu.cn/themes/stack/assets/js/esdToolsInit.js",
+  "retrieved": "2026-12-05",
+  "purpose": "Original upstream toolbar icons, retained without redrawing",
+  "pointer_source": "https://www.mangren.com/cdpf.org.cnV6_5/img/shubiao.ico",
+  "reading_data_sources": [
+    "https://www.mangren.com/cdpf.org.cnV6_5/pinyin.js",
+    "https://eagle.zju.edu.cn/themes/stack/assets/js/toolbar.js"
+  ]
+}
